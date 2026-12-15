@@ -16,11 +16,10 @@ class User{
 
 //class object 
 //user1 - name : Pronoy , age: 28
-// user2 - name : Eugin , age : 25
+// user2 - name : John , age : 35
 
 let user1 = new User("Pronoy", 28);
 user1.display();
-
 
 let user2 = new User("John", 35);
 user2.display();
