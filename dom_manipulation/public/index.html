@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dom-manipulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h3>User Registration</h3>
+    <form class="user-form">
+        <div>
+            <label for="name">Name:</label>
+            <input type="text" name="name" id="name">
+        </div>
+         <div>
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email">
+        </div>
+         <div>
+            <label for="country">Country:</label>
+            <select type="country" name="country" id="country">
+                <option value="bangladesh">Bangladesh</option>
+                <option value="bhutan">Bhutan</option>
+                <option value="nepal">Nepal</option>
+            </select>
+        </div>
+        <div>
+            <label for="feedback">Feedback:</label>
+            <textarea type="feedback" name="feedback" id="feedback" cols="40" rows="5">
+                
+            </textarea>
+        </div>
+        <div>
+            <button type="submit">Save</button>
+        </div>
+    </form>
+
+    
+    <script src="../dist/index.js"></script>
+</body>
+</html>
