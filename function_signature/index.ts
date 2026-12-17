@@ -15,7 +15,6 @@ userInfo3 = (age: number, name: string) => {
     return `Bangladesh ${age} ${name}`;
 };
 
-
 userInfo1();
 userInfo2("Victory Day");
 console.log(userInfo3("Victory Day", 55));
